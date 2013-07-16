@@ -10,4 +10,4 @@ What you can do with MediaMosa:
 * You can transcode the videos from one format to another.
 * You can set up access rights (domain, realm, user, group), and you can easily decide who can see a video.
 
-[Video-player-definitions]
+[test][Video-player-definitions]
