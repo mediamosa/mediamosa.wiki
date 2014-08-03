@@ -84,7 +84,40 @@ The bag-info.txt is a file in the root of the bagit that describes the metadata 
 
 Multiline is allowed, if indented with 2 spaces. The order of the fields is not relevant.
 
-The syntax of the Dublin Core fields is:  DC-<Dublin core field>, with the field being camelcase. for example:  DC-Title. Each asset has one bag-info.txt. So for example:
+The syntax of the Dublin Core fields is:  DC-<Dublin core field>, with the field being case insensitive. Currently supported are the following fields:
+
+```
+DC-Contributor: 
+DC-Coverage_spatial: 
+DC-Coverage_temporal: 
+DC-Creator: 
+DC-Date: 
+DC-Description: 
+DC-Format: 
+DC-Identifier: 
+DC-Language: 
+DC-Publisher: 
+DC-Relation: 
+DC-Rights: 
+DC-Source: 
+DC-Subject: 
+DC-Title: 
+DC-Type: 
+
+QDC-Created: 
+QDC-Description_abstract: 
+QDC-Format_extent: 
+QDC-Format_medium: 
+QDC-Hasformat: 
+QDC-Isformatof: 
+QDC-Isreferencedby: 
+QDC-Issued: 
+QDC-License: 
+QDC-Rightsholder: 
+QDC-Title_alternative: 
+```
+
+Each asset has one bag-info.txt. So for example:
 ```
 DC-AccessRights: open
 DC-Creator: Caine, Hall,
