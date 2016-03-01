@@ -18,4 +18,4 @@ What you can do with MediaMosa:
 * [Drush support in MediaMosa] (mediamosa-drush.md)
 * [Drush bagit documentation](drush-bagit.md)
   
-[test](test.md)
+[test](endpoints/test.md)
