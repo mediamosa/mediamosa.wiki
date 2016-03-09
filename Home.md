@@ -12,7 +12,7 @@ What you can do with MediaMosa:
 
 @todo: collect all available docs here.
 
-[Authorization](authorization)
+* [Authorization](authorization)
 
 ### Drush
 * [Drush support in MediaMosa] (mediamosa-drush.md)
