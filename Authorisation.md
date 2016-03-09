@@ -1,28 +1,28 @@
 #Authorisation
 
-Content protection rules define which users, user groups and EGA’s are authorised to access
+Content protection rules define which users, user groups and EGA’s are authorized to access
 media files. The content protection rules can be set using the management application and the
 EGA. An EGA can only set content protection rules for the media files stored in MediaMosa by
 that EGA.
 
 The rights can are assigned at asset level or on mediafile level. One of the options this offers is to provide
 public access to a number of low-quality videos in an asset, providing access to a high-quality
-version for a select group of users. Authorisation check takes place when the user requests a view on the mediafile.
+version for a select group of users. Authorization check takes place when the user requests a view on the mediafile.
 
 When a media file is uploaded, it is not automatically protected: all users can view the file. If one
 content protection rule is defined, the status changes to fully protected, except for the protection
 rules as defined.
 
-Content protection rules can be used to set the authorisation check for playback to:
+Content protection rules can be used to set the authorization check for playback to:
 * Domain
 
-  An Internet domain name, such as: only give access to surfnet.nl. All subdomains (such as
+  An Internet domain name, such as: only give access to surfnet.nl. All sub-domains (such as
   flex.surfnet.nl) would also have access.
 * Realm
 
   Such as jan@xs4all.nl, or @surfnet.nl. In the first case, the realm must be an exact match
   for the party requesting the media file. The second case is more flexible: it gives access to
-  all users that match *@surfnet.nl, as well as any subdomains (such as piet@surfnet.nl,
+  all users that match *@surfnet.nl, as well as any sub-domains (such as piet@surfnet.nl,
   jan@flex.surfnet.nl, joris@flex1.z33.surfnet.nl).
 * Users 
 
@@ -41,7 +41,7 @@ Content protection rules can be used to set the authorisation check for playback
   rights for other EGA’s are ignored, since users and groups are unique to each EGA. A user
   or group from a different EGA can never own or have rights to a media file.
 
-Adding more rules to one object allowes more users to view the object. An object with rules: acl_realm=surfnet.nl and alc_domain=xs4all.nl will allow surfnet and xs4all.nl.
+Adding more rules to one object allows more users to view the object. An object with rules: acl_realm=surfnet.nl and alc_domain=xs4all.nl will allow surfnet and xs4all.nl.
 
 
 ### Sitebuilder implementation
