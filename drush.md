@@ -27,3 +27,5 @@ package will work just fine. More installation instructions are found
 on the drush site: https://drupal.org/node/1791676
 
 See also the drush faq: [https://drupal.org/drush-faq](https://drupal.org/drush-faq)
+
+* [Drush bagit documentation](drush-bagit)
