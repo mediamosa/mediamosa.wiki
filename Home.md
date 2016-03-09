@@ -15,5 +15,5 @@ What you can do with MediaMosa:
 * [Authorization](authorization)
 
 ### Drush
-* [Drush support in MediaMosa] (mediamosa-drush.md)
-* [Drush bagit documentation](drush-bagit.md)
+* [Drush support in MediaMosa](drush)
+  * [Drush bagit documentation](drush-bagit)
