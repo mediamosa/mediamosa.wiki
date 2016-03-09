@@ -1,1 +1,1 @@
-[Introduction](https://github.com/mediamosa/mediamosa/wiki)
+[Welcome to MediaMosa](https://github.com/mediamosa/mediamosa/wiki)
