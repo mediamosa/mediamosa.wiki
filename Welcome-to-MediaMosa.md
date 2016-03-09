@@ -1,4 +1,3 @@
-# Welcome to MediaMosa
 MediaMosa is an open source media backend application.
 
 What you can do with MediaMosa:
