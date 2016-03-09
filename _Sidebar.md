@@ -1,2 +1,2 @@
-[Home](https://github.com/mediamosa/mediamosa/wiki)
-[Authorization](https://github.com/mediamosa/mediamosa/authorization)
+* [Home](https://github.com/mediamosa/mediamosa/wiki)
+* [Authorization](https://github.com/mediamosa/mediamosa/wiki/authorization)
