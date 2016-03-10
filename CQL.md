@@ -12,7 +12,7 @@ _Recommended to use 'exact'_
 `dc.identifier = "GT.000.567"`  
 _Recommended to use 'exact' as = operator will break up the term like 'any' operator_  
 `dc.title = "The empire strikes back"`  
-_Recommended to use 'adj'_
+_Recommended to use 'adj'_  
 `dc.date = "2014 2016"`  
 _Recommended to use 'within'_  
 
