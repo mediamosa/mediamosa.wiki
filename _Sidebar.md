@@ -4,6 +4,7 @@
 
 ### Search
 [Apache Solr](apache-solr)
+[CQL](cql)
 
 ### Drush
 * [Drush support in MediaMosa](drush)
