@@ -1,6 +1,6 @@
 ### Home
 * [Welcome to MediaMosa](https://github.com/mediamosa/mediamosa/wiki)
-* [Getting started](https://github.com/mediamosa/mediamosa/wiki/Getting-Started)
+* [Getting started](https://github.com/mediamosa/mediamosa/wiki/Getting-started)
 * [FAQ](https://github.com/mediamosa/mediamosa/wiki/Frequently-Asked-Questions)
 
 ### ACL
