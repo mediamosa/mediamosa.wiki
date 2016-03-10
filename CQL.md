@@ -4,13 +4,24 @@ For complex searching within the asset metadata, MediaMosa supports CQL.
 The current release 3.6 and lower release of MediaMosa implements CQL 1.2, the 'info:srw/cql-context-set/1/,mediamosa-v1.1' context set. The current implementation in MediaMosa does not allow all options used in the default CQL context set, as CQL does allow own implementation.
 
 ### Operator =
+The '=' operator works the same as 'any' in the MediaMosa 1.2 context. 
 
 Examples:  
 `asset.viewed = 4`  
 _Recommended to use 'exact'_  
-`dc.identifer = "gb 141 staff a-m"`  
-_Recommended to use 'exact'_  
-`dc.title = "lord of the rings"`  
-_Recommended to use 'adj'_  
-`dc.date = "2004 2006"`  
+`dc.identifier = "GT.000.567"`  
+_Recommended to use 'exact' as = operator will break up the term like 'any' operator_  
+`dc.title = "The empire strikes back"`  
+_Recommended to use 'adj'_
+`dc.date = "2014 2016"`  
 _Recommended to use 'within'_  
+
+### Operator exact
+This relation is used for exact equality matching. The term in the data is exactly equal to the term in the search.
+
+`dc.identifier exact "GT.000.567"`  
+Search for the string '"GT.000.567"' in the identifier index.  
+`dc.date exact "2016-02-18"`  
+Search for the given date.  
+`asset.viewed exact 4`  
+Search for number of views with exactly 4 views.  
