@@ -3,7 +3,7 @@
 * [FAQ](https://github.com/mediamosa/mediamosa/wiki/Frequently-Asked-Questions)
 
 ### Search
-[Apache Solr support in MediaMosa](apache-solr)
+[Apache Solr](apache-solr)
 
 ### Drush
 * [Drush support in MediaMosa](drush)
