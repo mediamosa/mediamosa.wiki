@@ -36,3 +36,10 @@ Search for the phrase 'The empire strikes back' somewhere in the title.
 `dc.description adj "red pencil"`  
 Search for 'red' followed by 'pencil' in the description.  
 
+### Operator any, all
+These relations may be used when the term contains multiple items to indicate "all of these items" or "any of these items". These queries could be expressed using boolean AND and OR respectively.
+
+`dc.title all "empire strikes "`  
+Search for both 'empire' and 'strikes' in the title.  
+`dc.description any "ubuntu debian"`  
+Search for either 'ubuntu' or 'debian' in the description.  
