@@ -6,9 +6,9 @@
 * [Authorization](https://github.com/mediamosa/mediamosa/wiki/Authorization)
 
 ### Search
-* [Apache Solr](https://github.com/mediamosa/mediamosa/wiki/search-apache-solr)
-* [CQL](https://github.com/mediamosa/mediamosa/wiki/search-cql)
+* [Apache Solr](https://github.com/mediamosa/mediamosa/wiki/Apache-Solr)
+* [CQL](https://github.com/mediamosa/mediamosa/wiki/CQL)
 
 ### Drush
-* [Drush support in MediaMosa](https://github.com/mediamosa/mediamosa/wiki/drush)
-  * [Drush bagit documentation](https://github.com/mediamosa/mediamosa/wiki/drush-bagit)
+* [Drush support in MediaMosa](https://github.com/mediamosa/mediamosa/wiki/Drush)
+  * [Drush bagit documentation](https://github.com/mediamosa/mediamosa/wiki/Drush-Bagit)
