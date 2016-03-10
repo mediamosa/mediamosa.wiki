@@ -4,10 +4,11 @@ For complex searching within the asset metadata, MediaMosa supports CQL.
 The current release 3.6 and lower release of MediaMosa implements CQL 1.2, the 'info:srw/cql-context-set/1/,mediamosa-v1.1' context set. The current implementation in MediaMosa does not allow all options used in the default CQL context set, as CQL does allow own implementation.
 
 CQL basic syntax:  
-`index relation term`  
+`index relation[/relation modifier, ...] term`  
 
 Example:  
-`dc.title any "foo"`
+`dc.title any "foo"`  
+`dc.title =/stem "foo"`  
 
 ## Relations
 MediaMosa CQL supports most of the default CQL relations.
@@ -67,3 +68,19 @@ These relations retain their regular meanings as pertaining to ordered terms (le
 Search for dates after the 1st of January, 2016  
 `asset.viewed < 4`  
 Search for asset with lesser views than 4.  
+
+## Relation modifiers
+
+### ignoreCase, respectCase  
+The server is instructed to either ignore or respect the case of the search term, rather than its default behavior (ignoreCase).
+
+## Booleans
+
+### AND
+The combination of two sets of records with AND will result in the set of records that appear in both of the sets.
+
+### OR 
+The combination of two sets of records with OR will result in the set of records that appear in either or both of the sets. It is therefor inclusive OR, not exclusive OR.
+
+### NOT
+The combination of two sets of records with NOT will result in the set of records that appear in the left set, but not in the right hand set. It cannot be used as a unary operator.
