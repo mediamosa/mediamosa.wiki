@@ -8,7 +8,7 @@ CQL basic syntax:
 
 Example:  
 `dc.title any "foo"`  
-`dc.title =/stem "foo"`  
+`dc.title =/respectCase "foo"`  
 
 ## Relations
 MediaMosa CQL supports most of the default CQL relations.
