@@ -3,8 +3,8 @@
 * [FAQ](https://github.com/mediamosa/mediamosa/wiki/Frequently-Asked-Questions)
 
 ### Search
-[Apache Solr](apache-solr)
-[CQL](cql)
+* [Apache Solr](apache-solr)
+* [CQL](cql)
 
 ### Drush
 * [Drush support in MediaMosa](drush)
