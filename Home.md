@@ -10,8 +10,6 @@ What you can do with MediaMosa:
 * You can create still images from the videos. And you can order, delete them, or set them as default.
 * You can set up access rights (domain, realm, user, group), and you can easily decide who can see a video.
 
-### Home
-* [Welcome to MediaMosa](https://github.com/mediamosa/mediamosa/wiki)
 * [Getting started](https://github.com/mediamosa/mediamosa/wiki/Getting-started)
 * [FAQ](https://github.com/mediamosa/mediamosa/wiki/Frequently-Asked-Questions)
 
