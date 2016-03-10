@@ -8,4 +8,4 @@
 
 ### Drush
 * [Drush support in MediaMosa](https://github.com/mediamosa/mediamosa/wiki/drush)
-  * [Drush bagit documentation]https://github.com/mediamosa/mediamosa/wiki/drush-bagit)
+  * [Drush bagit documentation](https://github.com/mediamosa/mediamosa/wiki/drush-bagit)
