@@ -7,10 +7,10 @@ The current release 3.6 and lower release of MediaMosa implements CQL 1.2, the '
 
 Examples:  
 `asset.viewed = 4`  
-Recommended to use 'exact'  
+_Recommended to use 'exact'_  
 `dc.identifer = "gb 141 staff a-m"`  
-Recommended to use 'exact'  
+_Recommended to use 'exact'_  
 `dc.title = "lord of the rings"`  
-Recommended to use 'adj'  
+_Recommended to use 'adj'_  
 `dc.date = "2004 2006"`  
-Recommended to use 'within'  
+_Recommended to use 'within'_  
