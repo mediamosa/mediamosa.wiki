@@ -32,7 +32,7 @@ _alias ==_
 This relation is used for phrase searches. All of the words in the search term must appear, and must be adjacent to each other in the record in the order of the search term.
 
 `dc.title adj "The empire strikes back"`  
-Search for the phrase 'The empire strikes back' somewhere in the title.
+Search for the phrase 'The empire strikes back' somewhere in the title.  
 `dc.description adj "red pencil"`  
-Search for 'red' followed by 'pencil' in the description.
+Search for 'red' followed by 'pencil' in the description.  
 
