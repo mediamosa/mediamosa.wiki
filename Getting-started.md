@@ -1,4 +1,4 @@
-Getting started with MediaMosa
+## Getting started with MediaMosa
 
 ### Getting MediaMosa
 * Download our source code [here](http://mediamosa.org/downloads).
