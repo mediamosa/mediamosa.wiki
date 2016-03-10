@@ -14,7 +14,7 @@ Example:
 MediaMosa CQL supports most of the default CQL relations.
 
 ### Relation =
-The '=' relation works the same as 'any' in the MediaMosa 1.2 context. 
+The '=' relation works the same as 'any' in the MediaMosa 1.1 context. 
 
 `asset.viewed = 4`  
 _Recommended to use 'exact'_  
