@@ -69,6 +69,27 @@ Search for dates after the 1st of January, 2016
 `asset.viewed < 4`  
 Search for asset with lesser views than 4.  
 
+## Wildcard searching and masking
+
+A single asterisk (*) is used to mask zero or more characters.  
+A single question mark (?) is used to mask a single character, thus N consecutive question-marks means mask N characters.  
+Carat/hat (^) is used as an anchor character for terms that are word lists, that is, where the relation is 'all' or 'any' or '==',  or 'adj'. It may not be used to anchor a string, that is, when the relation is 'exact' (string matches are, by default, anchored). It may occur at the beginning or end of a word (with no intervening space) to mean right or left anchored. "^" has no special meaning when it occurs within a word (not at the beginning or end) or string but must be escaped nevertheless.
+
+Backslash (\) is used to escape '*', '?', quote (") and '^' , as well as itself. Backslash not followed immediately by one of these characters is an error. 
+
+`dc.title = s*d`  
+Matches words that start with 's' and end in 'd'.  
+`dc.title adj "*fish food*"`  
+Matches a word that ends in fish, followed by a word that starts with food.  
+`dc.title = c?t`  
+Matches a three letter word that starts with c and ends in t.  
+`dc.title adj "^cat in the hat"`  
+Matches 'cat in the hat' where it is at the beginning of the field  
+`dc.title any "^cat ^dog rat^"`  
+Matches cat at the beginning, dog at the beginning or rat at the end  
+`dc.title exact "\"Of Couse\", she said"`  
+Escape internal double quotes within the term.  
+
 ## Relation modifiers
 
 ### ignoreCase, respectCase  
