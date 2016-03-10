@@ -8,7 +8,7 @@
 * Standard LAMP will work fine. MediaMosa only works with MySQL databases, including variants like MariaDB.
 
 ### Installing MediaMosa
-* Install LUA 5.1 (Higher version might work fine, but is untested) (required).
+* Install LUA 5.1 (required).
 * Install lpeg plugin for LUA (lua-lpeg) (required)
 * Install ffmpeg (required)
 * Follow the [Drupal 7 installation guide](https://www.drupal.org/documentation/install) (MediaMosa is an Drupal distribution).
