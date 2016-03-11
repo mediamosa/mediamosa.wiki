@@ -1,9 +1,12 @@
 ### Home
-* [Welcome to MediaMosa](https://github.com/mediamosa/mediamosa/wiki)
+* [MediaMosa](https://github.com/mediamosa/mediamosa/wiki)
 * [Getting started](https://github.com/mediamosa/mediamosa/wiki/Getting-started)
+* [Getting started API](https://github.com/mediamosa/mediamosa/wiki/Getting-started-API)
 * [FAQ](https://github.com/mediamosa/mediamosa/wiki/Frequently-Asked-Questions)
 
-### ACL
+### Concepts
+* [Client Applications](https://github.com/mediamosa/mediamosa/wiki/ClientApplications)
+* [Assets](https://github.com/mediamosa/mediamosa/wiki/Assets)
 * [Authorization](https://github.com/mediamosa/mediamosa/wiki/Authorization)
 
 ### Search
