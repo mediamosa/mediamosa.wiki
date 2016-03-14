@@ -14,13 +14,13 @@ These three restcalls can be combined in one:
 
 /upload/ticket/create [POST]
 
-User_id is required, will be used for registration of the owner in the
+The parameter 'user_id' is required, this will be used for registration of the owner in the
 asset. The rest call will provide a ticket_id, and with this a upload
 call can be made:
 
 /mediafile/upload?upload_ticket=... [POST] and the actual file in ?file
 
-### adding metadata to the asset
+### Adding metadata to the asset
 
 Adding metadata to the asset is performed with the rest call:
 
