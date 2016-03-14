@@ -6,9 +6,9 @@ Before an application is allowed to upload a mediafile, three steps
 has to be performed: create an asset, create a mediafile, and create a
 uploadticket. The rest calls are:
 
-/asset/create [POST]
-/mediafile/create [POST
-/mediafile/{mediafile_id}/uploadticket/create [POST]
+* /asset/create [POST]
+* /mediafile/create [POST]
+* /mediafile/{mediafile_id}/uploadticket/create [POST]
 
 These three restcalls can be combined in one:
 
