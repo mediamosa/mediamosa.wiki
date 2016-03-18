@@ -35,6 +35,11 @@ Search for the given date.
 `asset.viewed exact 4`  
 Search for number of views with exactly 4 views.  
 
+By default the exact relation is case insensitive. To force case sensitive exact search, use modifier 'respectcase':
+
+`dc.identifier exact/respectcase "GT.000.567"`  
+
+
 ### Relation adj
 _alias ==_
 
