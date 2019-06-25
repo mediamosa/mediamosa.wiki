@@ -2,6 +2,7 @@
 * [MediaMosa](https://github.com/mediamosa/mediamosa/wiki)
 * [Getting started](https://github.com/mediamosa/mediamosa/wiki/Getting-started)
 * [Getting started API](https://github.com/mediamosa/mediamosa/wiki/Getting-started-API)
+* [Client Application authentication](https://github.com/mediamosa/mediamosa/wiki/CAAuthentication)
 * [FAQ](https://github.com/mediamosa/mediamosa/wiki/Frequently-Asked-Questions)
 
 ### Concepts
